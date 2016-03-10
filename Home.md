@@ -7,3 +7,4 @@
 채용 정보 api 제공 사이트 목록
 * http://api.saramin.co.kr/documents/job-lookup-api-and-fields
 * http://company.jobkorea.co.kr/Network/Api.asp
+* https://openapi.work.go.kr/opi/opi/opia/wantedApiListVw.do
