@@ -1,3 +1,6 @@
+Git Auto Test
+https://github.com/integrations/feature/code
+
 파싱 대상 사이트 목록
 
 * http://highschool.career.co.kr/jobnote/jobnote_list.asp
