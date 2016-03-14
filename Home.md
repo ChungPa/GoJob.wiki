@@ -1,3 +1,6 @@
+Get Job Count (Saramin)
+http://highschool.saramin.co.kr/zf_user/highschool/jobs/major-list?pageCount=0
+
 Git Auto Test
 https://github.com/integrations/feature/code
 
